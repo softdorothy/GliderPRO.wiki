@@ -1,4 +1,4 @@
-Welcome to the glider_pro wiki!
+Welcome to the **Glider PRO** wiki!
 
 ![Glider PRO Splashscreen](http://www.scuzzstuff.org/gliderpro/gliderpro.png)
 
